@@ -83,7 +83,7 @@ export default async function handler(req, res) {
 
   // Build a readable email
   const lines = [
-    "New PAID booking — Deep Soak",
+    "New PAID booking — Versatile Maria Services",
     "",
     `Service:  ${meta.serviceLabel || meta.service || "—"}`,
     `Name:     ${meta.fullName || "—"}`,
@@ -118,7 +118,7 @@ export default async function handler(req, res) {
         // 'onboarding@resend.dev'. After verifying, use e.g. bookings@deepsoak.com
         from: process.env.EMAIL_FROM || "onboarding@resend.dev",
         to: NOTIFY_EMAIL,
-        subject: `New paid booking — ${meta.serviceLabel || meta.service || "Deep Soak"}`,
+        subject: `New paid booking — ${meta.serviceLabel || meta.service || "Versatile Maria Services"}`,
         text,
       }),
     });

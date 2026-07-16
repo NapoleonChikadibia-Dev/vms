@@ -352,7 +352,7 @@ if (serviceSelectEl) {
 // ── PAYSTACK CONFIG ──
 // Public key is safe in the browser. Replace with your real public key.
 // (Secret key lives ONLY in Vercel env vars — never here.)
-const PAYSTACK_PUBLIC_KEY = "pk_test_b67b6666ab80a6a3ad079e2f75a24a33bfa47d06";
+const PAYSTACK_PUBLIC_KEY = "pk_test_REPLACE_WITH_YOUR_PUBLIC_KEY";
 const WHATSAPP_NUMBER = "2348130828193";
 
 // Build the WhatsApp URL for a confirmed booking (used by the success button)
@@ -370,7 +370,7 @@ function buildWhatsAppUrl(details) {
   } = details;
 
   let lines = [
-    "*New Booking - Deep Soak*",
+    "*New Booking - Versatile Maria Services*",
     "",
     `*Name:* ${fullName}`,
     `*Phone:* ${phone}`,
