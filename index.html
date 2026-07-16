@@ -1,0 +1,464 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Deep soak is a known for swift and neat laundry services." />
+    <meta name="keywords" content="laundry, cleaning, swift, neat" />
+    <meta name="author" content="Deep Soak Team" />
+
+    <link rel="stylesheet" href="styles.css" />
+    <link rel="shortcut icon" href="/img/Logo Deep.png" type="image/x-icon">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap"
+        rel="stylesheet">
+
+    <script src="https://kit.fontawesome.com/345c81a322.js" crossorigin="anonymous"></script>
+    <script src="https://js.paystack.co/v2/inline.js"></script>
+
+    <title>Deep Soak</title>
+</head>
+
+<body>
+
+    <!-- BUBBLE CANVAS — sits over everything, pointer-events: none so clicks pass through -->
+    <canvas id="bubble-canvas"></canvas>
+
+    <div class="top-bar">
+        <!-- BLUE BANNER -->
+        <div class="blue">
+            <div class="marquee">
+                <span>Welcome to Deep Soak &nbsp;&nbsp;&nbsp;|&nbsp;&nbsp;&nbsp; Thank you for choosing us
+                    &nbsp;&nbsp;&nbsp;|&nbsp;&nbsp;&nbsp; Welcome to Deep Soak &nbsp;&nbsp;&nbsp;|&nbsp;&nbsp;&nbsp;
+                    Thank you for choosing us &nbsp;&nbsp;&nbsp;|&nbsp;&nbsp;&nbsp; What we doing for you today?</span>
+            </div>
+        </div>
+
+        <!-- HEADER -->
+        <header>
+            <div class="logo">
+                <img src="img/Logo Deep.png" alt="Deep Soak Logo" />
+            </div>
+
+            <button class="hamburger" id="hamburger">&#9776;</button>
+
+            <nav class="nav-menu" id="menu">
+                <ul>
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#services">Services</a></li>
+                    <li><a href="#pricing">Pricing</a></li>
+                    <li><a href="#howitworks">How It Works</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+                <button class="book-pickup">Book Pickup</button>
+            </nav>
+        </header>
+    </div>
+
+    <!-- HERO SECTION -->
+    <section class="first-section" id="home">
+        <div class="content">
+            <h1>We <span class="pick">Pick,</span> <span class="clean">Clean & Deliver</span> <br> Fresh Clothes</h1>
+            <p>Fast, Affordable & Reliable Laundry Services in Awka & Onitsha.</p>
+            <div class="button-container">
+                <button class="book-pickup">Book Pickup</button>
+                <button class="view-pricing">View Pricing</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- SERVICES SECTION -->
+    <section class="services-section" id="services">
+        <div class="container">
+            <h2 class="section-title">Our <span class="highlight">Services</span></h2>
+            <div class="services-grid">
+
+                <!-- CLEANING (grouped, with sub-types + frequency) -->
+                <div class="service-card service-card--wide">
+                    <div class="service-icon"><i class="fa-solid fa-broom" aria-hidden="true"></i></div>
+                    <h3>Cleaning</h3>
+                    <p>Thorough cleaning for every space, on your schedule.</p>
+                    <ul class="service-list">
+                        <li>Deep cleaning</li>
+                        <li>Residential cleaning</li>
+                        <li>Commercial cleaning</li>
+                        <li>Industrial cleaning</li>
+                        <li>Move-in &amp; move-out cleaning</li>
+                    </ul>
+                    <div class="service-tags" aria-label="Available cleaning schedules">
+                        <span class="service-tag">One-time</span>
+                        <span class="service-tag">Weekly</span>
+                        <span class="service-tag">Bi-weekly</span>
+                        <span class="service-tag">3x a week</span>
+                    </div>
+                </div>
+
+                <!-- LAUNDRY -->
+                <div class="service-card">
+                    <div class="service-icon"><i class="fa-solid fa-shirt" aria-hidden="true"></i></div>
+                    <h3>Laundry</h3>
+                    <p>Wash, fold, iron and dry cleaning done right.</p>
+                </div>
+
+                <!-- PICKUP -->
+                <div class="service-card">
+                    <div class="service-icon"><i class="fa-solid fa-truck-fast" aria-hidden="true"></i></div>
+                    <h3>Pickup &amp; Delivery</h3>
+                    <p>We come to you and bring it back fresh.</p>
+                </div>
+
+                <!-- INTERIOR DECORATION -->
+                <div class="service-card">
+                    <div class="service-icon"><i class="fa-solid fa-couch" aria-hidden="true"></i></div>
+                    <h3>Interior Decoration</h3>
+                    <p>Style and arrange your space beautifully.</p>
+                </div>
+
+                <!-- MOVING OF PROPERTY -->
+                <div class="service-card">
+                    <div class="service-icon"><i class="fa-solid fa-truck-ramp-box" aria-hidden="true"></i></div>
+                    <h3>Moving of Property</h3>
+                    <p>Safe, careful moving of your belongings.</p>
+                </div>
+
+                <!-- LAWNING -->
+                <div class="service-card">
+                    <div class="service-icon"><i class="fa-solid fa-seedling" aria-hidden="true"></i></div>
+                    <h3>Lawning</h3>
+                    <p>Neat, well-kept lawns and green spaces.</p>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- HOW IT WORKS SECTION -->
+    <section class="howitworks-section" id="howitworks">
+        <div class="container">
+            <h2 class="section-title">How It <span class="highlight">Works</span></h2>
+            <div class="steps-container">
+                <div class="step">
+                    <div class="step-number">1</div>
+                    <div class="step-icon">📱</div>
+                    <h3>Book Pickup</h3>
+                    <p>Schedule Online or WhatsApp</p>
+                </div>
+                <div class="step">
+                    <div class="step-number">2</div>
+                    <div class="step-icon">🚪</div>
+                    <h3>We Pick Up</h3>
+                    <p>We Come to You</p>
+                </div>
+                <div class="step">
+                    <div class="step-number">3</div>
+                    <div class="step-icon">🧼</div>
+                    <h3>We Clean</h3>
+                    <p>Expert Laundry Care</p>
+                </div>
+                <div class="step">
+                    <div class="step-number">4</div>
+                    <div class="step-icon">🚚</div>
+                    <h3>We Deliver</h3>
+                    <p>Fresh Clothes Delivered</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- PRICING SECTION -->
+    <section class="pricing-section" id="pricing">
+        <div class="container">
+            <h2 class="highlight">- Our Pricing Plans -</h2>
+            <div class="pricing-grid">
+                <!-- BASIC CARD -->
+                <div class="pricing-card" data-plan="Basic">
+                    <div class="block-one">
+
+                        <span class="bubble bubble1"></span>
+                        <span class="bubble bubble2"></span>
+                        <span class="bubble bubble3"></span>
+
+                        <h3>Basic</h3>
+                        <div class="price">₦3000</div>
+                        <p class="service-type">Wash & Fold</p>
+                    </div>
+                    <ul class="features">
+                        <li>✓ Same day service</li>
+                        <li>✓ Eco-friendly products</li>
+                        <li>✓ Quality guarantee</li>
+                    </ul>
+                    <button class="book-now-btn" data-plan="Basic">Book Now</button>
+                </div>
+
+                <!-- STANDARD CARD (Most Popular) -->
+                <div class="pricing-card popular" data-plan="Standard">
+                    <div class="popular-badge">Most Popular</div>
+                    <div class="block-two">
+
+                        <span class="bubble bubble1"></span>
+                        <span class="bubble bubble2"></span>
+                        <span class="bubble bubble3"></span>
+
+                        <h3>Standard</h3>
+                        <div class="price">₦5000</div>
+                        <p class="service-type">Wash & Iron</p>
+                    </div>
+                    <ul class="features">
+                        <li>✓ Free pickup & delivery</li>
+                        <li>✓ Professional ironing</li>
+                        <li>✓ 24hr turnaround</li>
+                    </ul>
+                    <button class="book-now-btn" data-plan="Standard">Book Now</button>
+                </div>
+
+                <!-- PREMIUM CARD -->
+                <div class="pricing-card" data-plan="Premium">
+                    <div class="block-three">
+
+                        <span class="bubble bubble1"></span>
+                        <span class="bubble bubble2"></span>
+                        <span class="bubble bubble3"></span>
+
+                        <h3>Premium</h3>
+                        <div class="price">₦8000</div>
+                        <p class="service-type">Dry Cleaning</p>
+                    </div>
+                    <ul class="features">
+                        <li>✓ Express service available</li>
+                        <li>✓ Stain protection</li>
+                        <li>✓ Premium packaging</li>
+                    </ul>
+                    <button class="book-now-btn" data-plan="Premium">Book Now</button>
+                </div>
+
+                <!-- CLEANING CARD -->
+                <div class="pricing-card" data-service="Cleaning">
+                    <div class="block-four">
+                        <span class="bubble bubble1"></span>
+                        <span class="bubble bubble2"></span>
+                        <span class="bubble bubble3"></span>
+
+                        <h3>Cleaning</h3>
+                        <div class="price">₦10000</div>
+                        <p class="service-type">Deep / Residential / Commercial</p>
+                    </div>
+                    <ul class="features">
+                        <li>✓ One-time or recurring</li>
+                        <li>✓ Move-in &amp; move-out</li>
+                        <li>✓ Trained cleaners</li>
+                    </ul>
+                    <button class="book-now-btn" data-service="Cleaning">Book Now</button>
+                </div>
+
+                <!-- INTERIOR DECORATION CARD -->
+                <div class="pricing-card" data-service="Interior Decoration">
+                    <div class="block-five">
+                        <span class="bubble bubble1"></span>
+                        <span class="bubble bubble2"></span>
+                        <span class="bubble bubble3"></span>
+
+                        <h3>Interior Decoration</h3>
+                        <div class="price">₦15000</div>
+                        <p class="service-type">Styling &amp; Setup</p>
+                    </div>
+                    <ul class="features">
+                        <li>✓ Space styling</li>
+                        <li>✓ Furniture arrangement</li>
+                        <li>✓ Custom to your taste</li>
+                    </ul>
+                    <button class="book-now-btn" data-service="Interior Decoration">Book Now</button>
+                </div>
+
+                <!-- MOVING OF PROPERTY CARD -->
+                <div class="pricing-card" data-service="Moving of Property">
+                    <div class="block-six">
+                        <span class="bubble bubble1"></span>
+                        <span class="bubble bubble2"></span>
+                        <span class="bubble bubble3"></span>
+
+                        <h3>Moving of Property</h3>
+                        <div class="price">₦20000</div>
+                        <p class="service-type">Safe &amp; Careful</p>
+                    </div>
+                    <ul class="features">
+                        <li>✓ Careful handling</li>
+                        <li>✓ Loading &amp; offloading</li>
+                        <li>✓ Flexible scheduling</li>
+                    </ul>
+                    <button class="book-now-btn" data-service="Moving of Property">Book Now</button>
+                </div>
+
+                <!-- LAWNING CARD -->
+                <div class="pricing-card" data-service="Lawning">
+                    <div class="block-seven">
+                        <span class="bubble bubble1"></span>
+                        <span class="bubble bubble2"></span>
+                        <span class="bubble bubble3"></span>
+
+                        <h3>Lawning</h3>
+                        <div class="price">₦7000</div>
+                        <p class="service-type">Lawn Care</p>
+                    </div>
+                    <ul class="features">
+                        <li>✓ Mowing &amp; trimming</li>
+                        <li>✓ Neat edges</li>
+                        <li>✓ Regular upkeep option</li>
+                    </ul>
+                    <button class="book-now-btn" data-service="Lawning">Book Now</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- BOOKING FORM SECTION -->
+    <section class="booking-section" id="booking">
+        <div class="container">
+            <h2 class="section-title">Book a <span class="highlight">Pickup</span></h2>
+            <form class="booking-form" id="pickupForm">
+                <div class="form-group">
+                    <label for="fullName">Full Name</label>
+                    <input type="text" id="fullName" placeholder="Full Name" required>
+                </div>
+                <div class="form-group">
+                    <label for="phone">Phone Number</label>
+                    <input type="tel" id="phone" placeholder="e.g. 0803 123 4567" required>
+                </div>
+                <div class="form-group">
+                    <label for="email">Email</label>
+                    <input type="email" id="email" placeholder="you@example.com" required>
+                </div>
+                <div class="form-group">
+                    <label for="address">Address</label>
+                    <input type="text" id="address" placeholder="Where should we come?" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="service">Service Needed</label>
+                    <select id="service" required>
+                        <option value="">Select a Service</option>
+                        <option value="Cleaning">Cleaning</option>
+                        <option value="Laundry">Laundry</option>
+                        <option value="Pickup">Pickup &amp; Delivery</option>
+                        <option value="Interior Decoration">Interior Decoration</option>
+                        <option value="Moving of Property">Moving of Property</option>
+                        <option value="Lawning">Lawning</option>
+                    </select>
+                </div>
+
+                <!-- Conditional: Cleaning -->
+                <div class="form-group conditional" id="cleaningTypeGroup" hidden>
+                    <label for="cleaningType">Type of Cleaning</label>
+                    <select id="cleaningType">
+                        <option value="">Select cleaning type</option>
+                        <option value="Deep Cleaning">Deep Cleaning</option>
+                        <option value="Residential Cleaning">Residential Cleaning</option>
+                        <option value="Commercial Cleaning">Commercial Cleaning</option>
+                        <option value="Industrial Cleaning">Industrial Cleaning</option>
+                        <option value="Move-in / Move-out">Move-in / Move-out</option>
+                    </select>
+                </div>
+                <div class="form-group conditional" id="frequencyGroup" hidden>
+                    <label for="frequency">How Often?</label>
+                    <select id="frequency">
+                        <option value="One-time">One-time</option>
+                        <option value="Weekly">Weekly</option>
+                        <option value="Bi-weekly">Bi-weekly</option>
+                        <option value="3x a week">3x a week</option>
+                    </select>
+                </div>
+
+                <!-- Conditional: Laundry -->
+                <div class="form-group conditional" id="laundryPlanGroup" hidden>
+                    <label for="laundryPlan">Laundry Plan</label>
+                    <select id="laundryPlan">
+                        <option value="">Select a plan</option>
+                        <option value="Basic (Wash & Fold) - ₦3000">Basic (Wash &amp; Fold) - ₦3000</option>
+                        <option value="Standard (Wash & Iron) - ₦5000">Standard (Wash &amp; Iron) - ₦5000</option>
+                        <option value="Premium (Dry Cleaning) - ₦8000">Premium (Dry Cleaning) - ₦8000</option>
+                    </select>
+                </div>
+
+                <div class="form-row">
+                    <div class="form-group">
+                        <label for="pickupDate">Preferred Date</label>
+                        <input type="date" id="pickupDate" required>
+                    </div>
+                    <div class="form-group" id="deliveryDateGroup">
+                        <label for="deliveryDate">Delivery Date</label>
+                        <input type="date" id="deliveryDate">
+                    </div>
+                </div>
+
+                <div class="form-group">
+                    <label for="message">Additional Message (Optional)</label>
+                    <textarea id="message" rows="4" placeholder="Anything else we should know?"></textarea>
+                </div>
+                <button type="submit" class="submit-btn">Submit Booking</button>
+            </form>
+
+            <!-- Shown after payment is confirmed -->
+            <div class="payment-success" id="paymentSuccess" hidden>
+                <div class="success-check">✓</div>
+                <h3>Payment Confirmed!</h3>
+                <p>Tap below to send us your booking details on WhatsApp so we can arrange your service.</p>
+                <button type="button" class="whatsapp-btn" id="whatsappNotifyBtn">
+                    <i class="fa-brands fa-whatsapp" aria-hidden="true"></i>
+                    Click to notify us on WhatsApp
+                </button>
+                <p class="success-ref" id="successRef"></p>
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER SECTION -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <h3>Our Services</h3>
+                    <ul>
+                        <li>Call Us</li>
+                        <li>Price Us</li>
+                        <li>Follow Us</li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h3>Services</h3>
+                    <ul>
+                        <li>Shoe Cleaning</li>
+                        <li>Furniture Cleaning</li>
+                        <li>Dry Cleaning</li>
+                        <li>Carpet Cleaning</li>
+                        <li>Ironing</li>
+                        <li>Stain Removal</li>
+                        <li>Expert Laundry Care</li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h3>Contact Info</h3>
+                    <ul>
+                        <li>📞 +234 123 456 7890</li>
+                        <li>✉️ info@deepsoak.com</li>
+                        <li>📍 Awka & Onitsha, Nigeria</li>
+                    </ul>
+                    <div class="social-links">
+                        <a href="#">📘</a>
+                        <a href="#">📸</a>
+                        <a href="#">🐦</a>
+                        <a href="#">💬</a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 Deep Soak. All Rights Reserved</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
